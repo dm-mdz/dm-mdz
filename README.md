@@ -1,6 +1,6 @@
 # MDZ
 
-Small, native, zero-bloat software built on one shared C11 core — no Electron, no cloud relay, no telemetry.
+Small, native, zero-bloat software built on one shared C11 core — cross-platform, Apache-2.0 open source.
 
 Every codebase is guarded by strict static checks (`-Werror`, `clang-tidy`, layer-isolation gates) and real-device verification.
 
@@ -16,7 +16,7 @@ Every codebase is guarded by strict static checks (`-Werror`, `clang-tidy`, laye
 
 ### 中文简介
 
-基于统一纯 C11 底座打造的小巧、原生、不臃肿的跨平台框架与桌面工具——不用 Electron、不走云端中转、零遥测。所有项目统一受静态架构门禁（`-Werror`、`clang-tidy`、分层隔离检查）与真机验收约束，全部采用 **Apache-2.0** 开源。
+基于统一纯 C11 底座打造的小巧、原生、不臃肿的跨平台框架与工具，全部采用 **Apache-2.0** 开源。所有项目统一受静态架构门禁（`-Werror`、`clang-tidy`、分层隔离检查）与真机验收约束。
 
 - [**dm**](https://github.com/dm-mdz/dm)：极简跨平台 C11 服务框架（五层隔离、四协议全双工、0 断连动态热替换、22 项静态架构门禁）
 - [**afar**](https://github.com/dm-mdz/afar)：无头 Mac mini + iPad 双模触控屏（低延迟 HEVC 加密直连 + 原生随航，已公证 DMG 仅 **1.4 MB**）
